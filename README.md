@@ -1,0 +1,30 @@
+# EveryWhereTouch 下载中心
+
+EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌面。这里提供安装包、文件校验和客户端更新清单。
+
+**[下载 1.0.0-beta.2 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.0-beta.2)**　[全部版本](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases)
+
+## 选择安装包
+
+请以对应版本页面的附件为准。安装前保存工作并结束远程会话。
+
+| 平台 | 文件名后缀 | 安装方式 |
+| --- | --- | --- |
+| Windows x64 | `x64-setup.exe` | 运行标准安装器，按提示安装或升级 |
+| macOS | `macos-universal.dmg` | Intel 与 Apple 芯片共用一个包，拖入「应用程序」 |
+| Ubuntu amd64 | `ubuntu-amd64.deb` | 使用系统软件安装器 |
+| Android | `android-test.apk` | 点击下载的测试包，按系统提示安装 |
+
+浏览器无需单独安装。被控端开启访问后，使用浏览器打开该电脑的 HTTPS 入口并核对证书。首次使用 macOS 或 Ubuntu 可能需要在目标电脑上允许共享屏幕和输入。
+
+## 本版变化
+
+双指捏合时可以同时移动画面。放大后可用双指拖动，适应窗口时双指上下滑动可滚动远端页面。移动端工具栏中的「连接状态」默认关闭，设置保存在当前浏览器。
+
+## 如何更新
+
+首次升级到 Beta 2 请手动安装。此后可从桌面端「系统设置 → 检查更新」或 Android 启动页检查新版。桌面端通过校验后打开安装器，由你确认安装。Android 会打开浏览器下载对应 APK。移动 Web 随被控端更新，升级后请刷新页面。
+
+手动下载后，可以在 Windows 使用 `Get-FileHash 文件名`，在 macOS 使用 `shasum -a 256 文件名`，在 Linux 使用 `sha256sum 文件名`，对照同一发布页的 `SHA256SUMS.txt`。校验不一致时请停止安装。
+
+这是预发布版本。Windows 使用本地签名，macOS 尚未公证，Android 使用测试签名。请在测试设备上验证，保留数据备份。
