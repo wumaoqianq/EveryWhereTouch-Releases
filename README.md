@@ -2,7 +2,7 @@
 
 EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌面。这里提供安装包、文件校验和客户端更新清单。
 
-**[Windows 安装包 · 1.0.1-beta.6](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.6/EveryWhereTouch-1.0.1-beta.6-x64-setup.exe)**　[Windows 版本说明与校验](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.1-beta.6)　[macOS、Ubuntu 和 Android · 1.0.1-beta.4](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.1-beta.4)　[全部版本](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases)
+**[下载 1.0.1-beta.6 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.1-beta.6)**　[全部版本](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases)
 
 ## 选择安装包
 
@@ -19,13 +19,13 @@ EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌�
 
 ## 本版变化
 
-**Windows Beta 6** 支持未配对设备检测和选择已知线路，剪贴板共享授权使用独立窗口。使用手机网页时，双指并行滑动操作滚轮。捏合或张开双指的同时可以拖动画面，缩放后保持两指不离屏还能继续移动。请先手动升级提供网页的 Windows 电脑，再刷新网页。
+**Beta 6** 支持在桌面端检测和选择未配对设备的已知线路，Windows 剪贴板共享授权改为独立窗口。手机网页上，双指并行滑动操作滚轮。捏合或张开双指的同时可以拖动画面，缩放后保持两指不离屏还能继续移动。请先升级提供网页的电脑，再刷新网页。
 
 **四端 Beta 4** 中，Android 改用原生主控，新增线路、会话、文件管理、终端和 SSH。手机网页与 Android 双指直接滑动控制滚轮，捏合缩放后保持两指不离屏可平移画面。Ubuntu 新增可选的锁屏控制台，由管理员启用，首次安装默认关闭。
 
 ## 如何更新
 
-Windows Beta 6 请从本页下载并覆盖安装。四端的「检查更新」目前仍提供 Beta 4。已有 1.0.0-beta.2 及以上版本的用户可从桌面端「系统设置 → 检查更新」或 Android 启动页或设置中检查新版。桌面端通过校验后打开安装器，由你确认安装。Android 会打开浏览器下载对应 APK。移动 Web 随被控端更新，升级后请刷新页面。
+已有 1.0.0-beta.2 及以上版本的用户可从桌面端「系统设置 → 检查更新」或 Android 启动页或设置中检查新版。桌面端通过校验后打开安装器，由你确认安装。Android 会打开浏览器下载对应 APK。移动 Web 随被控端更新，升级后请刷新页面。
 
 手动下载后，可以在 Windows 使用 `Get-FileHash 文件名`，在 macOS 使用 `shasum -a 256 文件名`，在 Linux 使用 `sha256sum 文件名`，对照同一发布页的 `SHA256SUMS.txt`。校验不一致时请停止安装。
 
