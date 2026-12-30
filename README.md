@@ -2,9 +2,13 @@
 
 EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌面。这里提供安装包、文件校验和客户端更新清单。
 
-**[下载 1.0.1-beta.7 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.1-beta.7)**　[全部版本](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases)
+**[下载 1.0.1-beta.10 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.1-beta.10)**　[全部版本](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases)
 
 ## 选择安装包
+
+**[Windows 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.10/EveryWhereTouch-1.0.1-beta.10-x64-setup.exe)** · [macOS 通用版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.10/EveryWhereTouch-1.0.1-beta.10-macos-universal.dmg) · [Ubuntu 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.10/EveryWhereTouch-1.0.1-beta.10-ubuntu-amd64.deb) · [Android 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.10/EveryWhereTouch-1.0.1-beta.10-android-test.apk)
+
+**设备发现中心 Hub**　[Windows x64](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.10/EveryWhereTouch-Hub-1.0.1-beta.10-x64-setup.exe) · [Debian 12 / Ubuntu amd64](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.10/EveryWhereTouch-Hub-1.0.1-beta.10-amd64.deb)
 
 请以对应版本页面的附件为准。安装前保存工作并结束远程会话。
 
@@ -15,11 +19,15 @@ EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌�
 | Ubuntu amd64 | `ubuntu-amd64.deb` | 使用系统软件安装器 |
 | Android | `android-test.apk` | 点击下载的测试包，按系统提示安装 |
 
-自建发现中心时，另选 `EveryWhereTouch-Hub-` 开头的 Windows x64 安装器或 Debian 12 / Ubuntu amd64 服务包。只在服务器上安装一次。[安装、配置及卸载说明](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.7/EveryWhereTouch-Hub-1.0.1-beta.7-README.md) · [服务包校验](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.7/EveryWhereTouch-Hub-1.0.1-beta.7-SHA256SUMS.txt)
+自建发现中心时，另选 `EveryWhereTouch-Hub-` 开头的 Windows x64 安装器或 Debian 12 / Ubuntu amd64 服务包。只在服务器上安装一次。[安装、配置及卸载说明](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.10/EveryWhereTouch-Hub-1.0.1-beta.10-README.md) · [服务包校验](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.10/EveryWhereTouch-Hub-1.0.1-beta.10-SHA256SUMS.txt)
 
 浏览器无需单独安装。被控端开启访问后，使用浏览器打开该电脑的 HTTPS 入口并核对证书。首次使用 macOS 或 Ubuntu 可能需要在目标电脑上允许共享屏幕和输入。
 
 ## 本版变化
+
+**Beta 10** 的发现中心新装默认监听 TCP 9443。开放登记时，桌面端填写域名或 IP 加端口就能领取设备码，输入对方的设备码后双方互见。Android 主控可以用同一地址和目标设备码添加在线设备。远程桌面仍需目标设备授权。公开登记有频率和数量限制，普通服务地址不包含共享 TURN 授权。
+
+已有私有中心保留原有设置。Windows 覆盖安装时可勾选「开放登记」，已有管理员密码时两个密码框留空即可保留。Linux 将配置文件里的 `private` 设为 `false` 并重启服务。网页管理仍需管理员密码。客户端和 Hub 独立升级。
 
 **Beta 7** 新增独立设备发现中心。在管理页复制完整接入地址，仅分享给可信的人。桌面端在「网络跳板 → 标准 TURN → 设备发现中心」粘贴地址，打开「设备码互联」输入对方的设备码。双方建立互见关系后可用设备 ID 访问。无地址或原线路都不通时，客户端会向中心重新查询。设备码不授予远控权限。Android 可按设备码添加在线设备并使用 ID 直连。
 
