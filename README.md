@@ -2,11 +2,11 @@
 
 EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌面。这里提供安装包、文件校验和客户端更新清单。
 
-**[下载 1.0.2-beta.1 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.2-beta.1)**　[全部版本](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases)
+**[下载 1.0.2-beta.2 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.2-beta.2)**　[全部版本](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases)
 
 ## 选择安装包
 
-**[Windows 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.2-beta.1/EveryWhereTouch-1.0.2-beta.1-x64-setup.exe)** · [macOS 通用版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.2-beta.1/EveryWhereTouch-1.0.2-beta.1-macos-universal.dmg) · [Ubuntu 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.2-beta.1/EveryWhereTouch-1.0.2-beta.1-ubuntu-amd64.deb) · [Android 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.2-beta.1/EveryWhereTouch-1.0.2-beta.1-android-test.apk)
+**[Windows 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.2-beta.2/EveryWhereTouch-1.0.2-beta.2-x64-setup.exe)** · [macOS 通用版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.2-beta.2/EveryWhereTouch-1.0.2-beta.2-macos-universal.dmg) · [Ubuntu 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.2-beta.2/EveryWhereTouch-1.0.2-beta.2-ubuntu-amd64.deb) · [Android 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.2-beta.2/EveryWhereTouch-1.0.2-beta.2-android-test.apk)
 
 **设备发现中心 Hub**　[Windows x64](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.14/EveryWhereTouch-Hub-1.0.1-beta.14-x64-setup.exe) · [Debian 12 / Ubuntu amd64](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.14/EveryWhereTouch-Hub-1.0.1-beta.14-amd64.deb)
 
@@ -25,6 +25,8 @@ EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌�
 
 ## 本版变化
 
+**1.0.2 Beta 2** 文件与纯终端可在原标签重新验证，Windows PowerShell 和 CMD 可在同一终端中切换。连接开启网络跳板的设备后，外网桌面端可在设备列表查看该跳板发现的内网设备与地址。请同时更新主控端与被控端。
+
 **1.0.2 Beta 1** 通过域名或 IP 登录后，桌面端会合并已验证设备的地址、设备编号和可用的中继线路。在「设备详情与权限」可以查看对方上次登录时提供的设备码。组内发现与 Hub 自动发现可同时使用。Web 当前画面主动粘贴不再逐次确认。桌面端和 Web 端都可以从「关于软件」查看使用场景与安装说明。建议两端都升级，并重新打开网页。独立 Hub 沿用 Beta 14。
 
 **Beta 15** 修复 Web 多标签断线后的服务端本机重连，改进从浏览器向远端粘贴图片。请更新提供网页的电脑，在保存工作后重新打开页面获取新版。其他远端和 Hub 无须为这两项修复换码或重装。
@@ -35,7 +37,7 @@ EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌�
 
 升级前请保存工作并结束远程会话。旧版本更新时若长时间没有进度，可在本页下载对应的完整安装包。
 
-Ubuntu Wayland 在解锁后快速恢复共享时直接显示桌面，减少全屏状态提示和采集内存分配。建议用 `sudo apt install ./EveryWhereTouch-1.0.2-beta.1-ubuntu-amd64.deb` 安装并保留推荐依赖 `python3-gst-1.0`。
+Ubuntu Wayland 在解锁后快速恢复共享时直接显示桌面，减少全屏状态提示和采集内存分配。建议用 `sudo apt install ./EveryWhereTouch-1.0.2-beta.2-ubuntu-amd64.deb` 安装并保留推荐依赖 `python3-gst-1.0`。
 
 **Beta 14** 的发现中心新装默认监听 TCP 9443。开放登记时，桌面端填写域名或 IP 加端口就能领取设备码，输入对方的设备码后双方互见。Android 主控可以用同一地址和目标设备码添加在线设备。远程桌面仍需目标设备授权。公开登记有频率和数量限制，普通服务地址不包含共享 TURN 授权。
 
