@@ -2,7 +2,15 @@
 
 EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌面。这里提供安装包、文件校验和客户端更新清单。
 
-**[下载 1.0.3-beta.2 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.3-beta.2)**　[全部版本](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases)
+**[下载 1.0.3-beta.3 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/tag/v1.0.3-beta.3)**　[全部版本](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases)
+
+## 1.0.3 Beta 3 设备名称与发现
+
+Ubuntu 和 Debian 现在从系统读取主机名。即使系统服务没有设置主机名环境变量，局域网发现和远程桌面、纯文件、纯终端会话也能使用系统名称。
+
+- 已保存的访问记录与局域网发现结果在设备编号和指纹一致时合并。旧的占位名称和“未知系统”可由对应的设备信息补全，手动备注与收藏保留。
+- 身份不一致的设备仍分开显示。地址、名称和系统类型都不能用于授予访问权限。
+- 建议先升级 Ubuntu 被控端，再升级主控客户端。Web 管理页请在提供页面的服务升级后刷新。原有设备不需要删除或重新配对。
 
 ## 纯文件访问
 
@@ -15,7 +23,7 @@ EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌�
 
 ## 选择安装包
 
-**[Windows 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.3-beta.2/EveryWhereTouch-1.0.3-beta.2-x64-setup.exe)** · [macOS 通用版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.3-beta.2/EveryWhereTouch-1.0.3-beta.2-macos-universal.dmg) · [Ubuntu 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.3-beta.2/EveryWhereTouch-1.0.3-beta.2-ubuntu-amd64.deb) · [Android 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.3-beta.2/EveryWhereTouch-1.0.3-beta.2-android-test.apk)
+**[Windows 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.3-beta.3/EveryWhereTouch-1.0.3-beta.3-x64-setup.exe)** · [macOS 通用版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.3-beta.3/EveryWhereTouch-1.0.3-beta.3-macos-universal.dmg) · [Ubuntu 客户端](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.3-beta.3/EveryWhereTouch-1.0.3-beta.3-ubuntu-amd64.deb) · [Android 测试版](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.3-beta.3/EveryWhereTouch-1.0.3-beta.3-android-test.apk)
 
 **设备发现中心 Hub**　[Windows x64](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.14/EveryWhereTouch-Hub-1.0.1-beta.14-x64-setup.exe) · [Debian 12 / Ubuntu amd64](https://github.com/wumaoqianq/EveryWhereTouch-Releases/releases/download/v1.0.1-beta.14/EveryWhereTouch-Hub-1.0.1-beta.14-amd64.deb)
 
@@ -62,7 +70,7 @@ EveryWhereTouch 支持从电脑、手机和浏览器访问已授权的远程桌�
 
 升级前请保存工作并结束远程会话。旧版本更新时若长时间没有进度，可在本页下载对应的完整安装包。
 
-Ubuntu Wayland 在解锁后快速恢复共享时直接显示桌面，减少全屏状态提示和采集内存分配。建议用 `sudo apt install ./EveryWhereTouch-1.0.3-beta.2-ubuntu-amd64.deb` 安装并保留推荐依赖 `python3-gst-1.0`。
+Ubuntu Wayland 在解锁后快速恢复共享时直接显示桌面，减少全屏状态提示和采集内存分配。建议用 `sudo apt install ./EveryWhereTouch-1.0.3-beta.3-ubuntu-amd64.deb` 安装并保留推荐依赖 `python3-gst-1.0`。
 
 **Beta 14** 的发现中心新装默认监听 TCP 9443。开放登记时，桌面端填写域名或 IP 加端口就能领取设备码，输入对方的设备码后双方互见。Android 主控可以用同一地址和目标设备码添加在线设备。远程桌面仍需目标设备授权。公开登记有频率和数量限制，普通服务地址不包含共享 TURN 授权。
 
